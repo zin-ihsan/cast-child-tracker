@@ -2,3 +2,5 @@
 .vscode
 .env
 secrets.h
+
+google-services.json
